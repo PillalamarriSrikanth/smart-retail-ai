@@ -1,0 +1,6 @@
+{
+  "intents": [
+    {"tag": "greeting", "patterns": ["hi", "hello", "hey"], "responses": ["Hello! How can I assist you today?"]},
+    {"tag": "bye", "patterns": ["bye", "goodbye"], "responses": ["Goodbye!"]}
+  ]
+}
